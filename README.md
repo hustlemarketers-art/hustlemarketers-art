@@ -23,10 +23,13 @@ This is where I publish the scripts, calculators and audit tools I use in client
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [hustle-schema-studio](https://github.com/hustlemarketers-art/hustle-schema-studio) ([live tool](https://hustlemarketers-art.github.io/hustle-schema-studio/)) | JSON-LD schema generator and checker: 12 schema types, connected entities, plain-language error reports, Google rich-result notes and WordPress install steps | JavaScript |
-| [google-ads-scripts](https://github.com/hustlemarketers-art/google-ads-scripts) | Five read-only Google Ads scripts: campaign audit, Search + Performance Max search term report, Shopping product performance, budget pacing and broken final URL checks | JavaScript, GAQL |
-| [merchant-center-feed-monitor](https://github.com/hustlemarketers-art/merchant-center-feed-monitor) | Merchant Center feed health monitor on the new Merchant API: Shopping ads and free-listing disapprovals by country, vanished markets, zero or tiny prices, custom-label and product ID changes, ranked by Google Ads spend, with Sheets reports and email or Slack alerts (offline-tested; live validation in progress) | JavaScript, Merchant API |
-| [seo-audit-toolkit](https://github.com/hustlemarketers-art/seo-audit-toolkit) | Technical SEO crawler (status codes, titles, canonicals, robots, JSON-LD, internal links) and a Search Console query overlap finder for spotting possible keyword cannibalization | Python |
+| [google-ads-scripts](https://github.com/hustlemarketers-art/google-ads-scripts) ([docs](https://hustlemarketers-art.github.io/google-ads-scripts/)) | Five read-only Google Ads scripts: campaign audit, Search + Performance Max search term report, Shopping product performance, budget pacing and broken final URL checks | JavaScript, GAQL |
+| [merchant-center-feed-monitor](https://github.com/hustlemarketers-art/merchant-center-feed-monitor) ([docs](https://hustlemarketers-art.github.io/merchant-center-feed-monitor/)) | Merchant Center feed health monitor on the new Merchant API: Shopping ads and free-listing disapprovals by country, vanished markets, zero or tiny prices, custom-label and product ID changes, ranked by Google Ads spend, with Sheets reports and email or Slack alerts (offline-tested; live validation in progress) | JavaScript, Merchant API |
+| [seo-audit-toolkit](https://github.com/hustlemarketers-art/seo-audit-toolkit) ([docs](https://hustlemarketers-art.github.io/seo-audit-toolkit/)) | Technical SEO crawler (status codes, titles, canonicals, robots, JSON-LD, internal links) and a Search Console query overlap finder for spotting possible keyword cannibalization | Python |
 | [ppc-profitability-calculator](https://github.com/hustlemarketers-art/ppc-profitability-calculator) ([live demo](https://hustlemarketers-art.github.io/ppc-profitability-calculator/)) | ROAS vs. contribution margin, break-even ROAS and break-even revenue | HTML, JavaScript |
+| [HM SEO X-Ray](https://chromewebstore.google.com/detail/hm-seo-x-ray/obpianbbalapnlealfdbpmacbkdhnbjn) (Chrome Web Store) | Checks the page you are viewing for on-page SEO issues, shows prioritised fixes and lets you copy or export the results | Chrome extension |
+
+All of the open-source tools are listed together at [hustlemarketers-art.github.io](https://hustlemarketers-art.github.io/).
 
 ## Selected results
 
@@ -47,6 +50,7 @@ From published case studies; each page gives the client context, reporting perio
 ## Free marketing tools
 
 - [Google Ads Audit Checklist](https://hustlemarketers.com/tools/google-ads-audit-checklist/): score an account across 64 weighted checks
+- [Dofollow Link Checker](https://hustlemarketers.com/tools/dofollow-link-checker/): see which links on a page pass link equity
 - [Google Shopping Feed Validator and Bing Feed Mapper](https://hustlemarketers.com/tools/feed-attribute-mapper/)
 - [Schema Checker](https://hustlemarketers.com/tools/schema-checker/): validate JSON-LD against Google's rich result requirements
 - [SEO ROI Calculator](https://hustlemarketers.com/tools/seo-roi-calculator/)
