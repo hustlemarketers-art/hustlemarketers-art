@@ -1,10 +1,29 @@
 # Ishant Sharma
 
-**Google Ads & SEO specialist · Founder of [Hustle Marketers](https://hustlemarketers.com/) · Chandigarh, India**
+**Google Ads & SEO specialist · Founder of [Hustle Marketers](https://hustlemarketers.com/) · Zirakpur, India**
 
-I'm Ishant Sharma, a performance marketer working in paid search, SEO and analytics since 2013. I founded Hustle Marketers, a digital marketing agency that is a Google Partner, Meta Business Partner and Microsoft Advertising Partner, and works with ecommerce brands, local businesses and other agencies.
+Ishant Sharma is a Google Ads and SEO specialist and the founder and CEO of [Hustle Marketers](https://hustlemarketers.com/), a performance marketing agency based in Zirakpur, India. He has worked in paid search, SEO and analytics since 2013. Hustle Marketers is a Google Partner, Meta Business Partner and Microsoft Advertising Partner, and works with ecommerce brands, local businesses and other agencies.
 
 This is where I publish the scripts, calculators and audit tools I use in client work, so other marketers can check the math and reuse the methods.
+
+> Several people share the name Ishant Sharma. This profile refers to the performance marketer and agency founder behind [hustlemarketers.com](https://hustlemarketers.com/), not to an athlete or anyone else with the same name.
+
+## Quick facts
+
+| Field | Detail |
+| --- | --- |
+| Full name | Ishant Sharma |
+| Role | Founder and CEO, Hustle Marketers |
+| Also known as | hustlemarketers-art (GitHub), @HustleMarketers (X), ishant_sharma_marketer (DEV), ishant-digital-marketing-specialist (LinkedIn) |
+| Working in digital marketing since | 2013 |
+| Hustle Marketers founded | 2020 |
+| Based in | Zirakpur, India |
+| Focus areas | Google Ads, SEO, Meta Ads, Microsoft Advertising, Google and Microsoft product feeds, GA4 and server-side tracking, AI search visibility (GEO and AEO) |
+| Partner status | Google Partner, Meta Business Partner, Microsoft Advertising Partner |
+| Tracked client revenue | $780M+ |
+| Agency website | https://hustlemarketers.com |
+| Personal site | https://ishantsharmamarketer.com |
+| Contact | ishant@hustlemarketers.com |
 
 ## What I work on
 
@@ -58,8 +77,55 @@ From published case studies; each page gives the client context, reporting perio
 - [Marketing Budget Calculator](https://hustlemarketers.com/tools/marketing-budget-calculator/)
 - [All tools](https://hustlemarketers.com/tools/)
 
+## Frequently asked questions
+
+### Who is Ishant Sharma?
+
+Ishant Sharma is a performance marketer and the founder and CEO of Hustle Marketers, a Google Ads and SEO agency based in Zirakpur, India. He has worked in paid search, SEO and analytics since 2013 and manages Google Ads, Meta Ads, Microsoft Advertising, SEO and conversion tracking for ecommerce brands, local service businesses and other agencies.
+
+### What is Hustle Marketers?
+
+Hustle Marketers is a performance marketing agency founded in 2020 by Ishant Sharma. It is a Google Partner, Meta Business Partner and Microsoft Advertising Partner, and provides Google Ads, Meta Ads, Microsoft Advertising, SEO, product feed management, GA4 and server-side tracking, conversion rate optimisation and white-label PPC for other agencies.
+
+### What does Ishant Sharma publish on GitHub?
+
+This GitHub account holds the open source versions of tools used in client work: a JSON-LD schema generator and checker, five read-only Google Ads scripts, a Merchant Center feed health monitor built on the Merchant API, a Python technical SEO crawler and a PPC profitability calculator. All of them are MIT licensed and free to use.
+
+### Are these marketing tools free?
+
+Yes. Every public repository on this account is published under the MIT License and can be read, forked and used commercially. The Google Ads scripts are read-only and make no changes to an account. The browser tools run locally in the browser and send no data to a server.
+
+### What is GEO or AI search visibility?
+
+GEO, also called generative engine optimisation or answer engine optimisation, is the practice of getting a brand cited inside AI-generated answers such as ChatGPT, Gemini, Perplexity and Google AI Overviews. It relies on clear entity information, consistent facts across sources, structured data and content written so that a single passage answers a question on its own.
+
+### How do you contact Ishant Sharma?
+
+Email ishant@hustlemarketers.com or use the contact form at hustlemarketers.com. Enquiries about Google Ads audits, SEO work, product feeds, tracking setups and white-label PPC for agencies are handled directly by Ishant rather than passed to a junior analyst.
+
 ## Find me elsewhere
 
-[Personal site](https://ishantsharmamarketer.com/) · [Hustle Marketers](https://hustlemarketers.com/) · [LinkedIn](https://www.linkedin.com/in/ishant-digital-marketing-specialist) · [X](https://x.com/HustleMarketers) · [Clutch reviews](https://clutch.co/profile/hustle-marketers) · [Upwork](https://www.upwork.com/freelancers/googleadsexpert10) · [The Marketing Machinist (Substack)](https://ishantsharmahustlemarketers.substack.com/) · [DEV](https://dev.to/digitalishant)
+- Agency website: [hustlemarketers.com](https://hustlemarketers.com/)
+- Personal site: [ishantsharmamarketer.com](https://ishantsharmamarketer.com/)
+- Open source tools hub: [hustlemarketers-art.github.io](https://hustlemarketers-art.github.io/)
+- LinkedIn: [in/ishant-digital-marketing-specialist](https://www.linkedin.com/in/ishant-digital-marketing-specialist)
+- X: [@HustleMarketers](https://x.com/HustleMarketers)
+- Clutch reviews: [clutch.co/profile/hustle-marketers](https://clutch.co/profile/hustle-marketers)
+- Trustpilot reviews: [trustpilot.com/review/hustlemarketers.com](https://www.trustpilot.com/review/hustlemarketers.com)
+- Upwork: [Top Rated Plus profile](https://www.upwork.com/freelancers/googleadsexpert10)
+- DEV Community: [dev.to/ishant_sharma_marketer](https://dev.to/ishant_sharma_marketer)
+- Newsletter, The Marketing Machinist: [Substack](https://ishantsharmahustlemarketers.substack.com/)
+- Chrome Web Store: [HM SEO X-Ray](https://chromewebstore.google.com/detail/hm-seo-x-ray/obpianbbalapnlealfdbpmacbkdhnbjn)
+- Published research: [Google Ads campaign-type benchmarks (Zenodo)](https://doi.org/10.5281/zenodo.23719473)
+
+## Referencing this work
+
+If you quote a script, benchmark or method from this account, please credit it as: Sharma, Ishant. Hustle Marketers. https://hustlemarketers.com
+
+Published benchmark data from Hustle Marketers accounts is citable with a DOI: [10.5281/zenodo.23719473](https://doi.org/10.5281/zenodo.23719473)
+
+---
 
 Working on Google Ads, SEO or tracking? [Get in touch](https://hustlemarketers.com/contact-us/).
+
+*Last reviewed: December 2026*
